@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:58:55.240263-05:00",
+ "generated_at": "2026-12-19T02:44:50.930675-05:00",
  "nfl_state": {
   "week": 15,
   "season_type": "regular",
@@ -399,7 +399,7 @@
    "team": "GB",
    "injury": null,
    "injury_detail": null,
-   "proj": 13.06,
+   "proj": 13.07,
    "season_pts": 162.8,
    "gp": 13,
    "ppg": 12.5,
@@ -578,7 +578,7 @@
    "game_status": "pre_game",
    "bye": 7,
    "depth": null,
-   "trend_rank": 6
+   "trend_rank": 5
   }
  ],
  "my_bench": [
@@ -684,7 +684,7 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": "RB2",
-   "trend_rank": 23
+   "trend_rank": 22
   },
   {
    "id": "6130",
@@ -742,7 +742,7 @@
    "slot": "WR",
    "id": "12501",
    "name": "Matthew Golden",
-   "proj": 13.06
+   "proj": 13.07
   },
   {
    "slot": "WR",
@@ -781,8 +781,8 @@
    "proj": 8.22
   }
  ],
- "proj_current": 101.36,
- "proj_optimal": 108.81,
+ "proj_current": 101.37,
+ "proj_optimal": 108.82,
  "schedule_results": [
   {
    "week": 1,
@@ -924,7 +924,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": "QB1",
-    "trend_rank": 14,
+    "trend_rank": 13,
     "waiver_note": null
    },
    {
@@ -978,7 +978,7 @@
     "game_status": "pre_game",
     "bye": 14,
     "depth": "QB1",
-    "trend_rank": 27,
+    "trend_rank": 30,
     "waiver_note": null
    },
    {
@@ -1005,7 +1005,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "QB1",
-    "trend_rank": 60,
+    "trend_rank": 58,
     "waiver_note": null
    },
    {
@@ -1140,7 +1140,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "QB1",
-    "trend_rank": 26,
+    "trend_rank": 28,
     "waiver_note": null
    },
    {
@@ -1250,7 +1250,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "RB2",
-    "trend_rank": 30,
+    "trend_rank": 23,
     "waiver_note": null
    },
    {
@@ -1603,7 +1603,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "RWR1",
-    "trend_rank": 58,
+    "trend_rank": 57,
     "waiver_note": null
    },
    {
@@ -1630,7 +1630,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "RWR2",
-    "trend_rank": 8,
+    "trend_rank": 9,
     "waiver_note": null
    },
    {
@@ -1657,7 +1657,7 @@
     "game_status": "complete",
     "bye": 7,
     "depth": "LWR2",
-    "trend_rank": 13,
+    "trend_rank": 14,
     "waiver_note": null
    },
    {
@@ -1874,7 +1874,7 @@
     "bye": 8,
     "depth": "RWR3",
     "trend_rank": null,
-    "waiver_note": "recently dropped (0.4d ago) - likely on waivers"
+    "waiver_note": "recently dropped (0.6d ago) - likely on waivers"
    },
    {
     "id": "7571",
@@ -2010,7 +2010,7 @@
     "game_status": "pre_game",
     "bye": 5,
     "depth": "TE1",
-    "trend_rank": 3,
+    "trend_rank": 2,
     "waiver_note": null
    },
    {
@@ -2118,7 +2118,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": "TE1",
-    "trend_rank": 41,
+    "trend_rank": 43,
     "waiver_note": null
    },
    {
@@ -2199,7 +2199,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "TE1",
-    "trend_rank": 5,
+    "trend_rank": 6,
     "waiver_note": null
    },
    {
@@ -2309,7 +2309,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "K1",
-    "trend_rank": 52,
+    "trend_rank": 50,
     "waiver_note": null
    },
    {
@@ -2336,7 +2336,7 @@
     "game_status": "pre_game",
     "bye": 5,
     "depth": "K1",
-    "trend_rank": 46,
+    "trend_rank": 47,
     "waiver_note": null
    },
    {
@@ -2500,7 +2500,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": null,
-    "trend_rank": 40,
+    "trend_rank": 41,
     "waiver_note": null
    },
    {
@@ -2554,7 +2554,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": null,
-    "trend_rank": 35,
+    "trend_rank": 34,
     "waiver_note": null
    },
    {
@@ -2745,7 +2745,7 @@
    "game_status": "pre_game",
    "bye": 5,
    "depth": "TE1",
-   "trend_rank": 3
+   "trend_rank": 2
   },
   {
    "id": "8111",
@@ -2771,7 +2771,7 @@
    "game_status": "pre_game",
    "bye": 10,
    "depth": "TE1",
-   "trend_rank": 5
+   "trend_rank": 6
   },
   {
    "id": "5119",
@@ -2823,7 +2823,7 @@
    "game_status": "pre_game",
    "bye": 10,
    "depth": "RWR2",
-   "trend_rank": 8
+   "trend_rank": 9
   },
   {
    "id": "12500",
@@ -2878,32 +2878,6 @@
    "trend_rank": 12
   },
   {
-   "id": "9754",
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "team": "LAC",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 6.13,
-   "season_pts": 64.3,
-   "gp": 13,
-   "ppg": 4.9,
-   "recent": [
-    2.2,
-    1.9,
-    19.6
-   ],
-   "snap_pct": 78,
-   "tgt_pg": 4.4,
-   "rush_pg": 0.3,
-   "opp": "vs SF",
-   "game_date": "2026-12-17",
-   "game_status": "complete",
-   "bye": 7,
-   "depth": "LWR2",
-   "trend_rank": 13
-  },
-  {
    "id": "421",
    "name": "Matthew Stafford",
    "pos": "QB",
@@ -2927,6 +2901,32 @@
    "game_status": "pre_game",
    "bye": 11,
    "depth": "QB1",
+   "trend_rank": 13
+  },
+  {
+   "id": "9754",
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "team": "LAC",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 6.13,
+   "season_pts": 64.3,
+   "gp": 13,
+   "ppg": 4.9,
+   "recent": [
+    2.2,
+    1.9,
+    19.6
+   ],
+   "snap_pct": 78,
+   "tgt_pg": 4.4,
+   "rush_pg": 0.3,
+   "opp": "vs SF",
+   "game_date": "2026-12-17",
+   "game_status": "complete",
+   "bye": 7,
+   "depth": "LWR2",
    "trend_rank": 14
   },
   {
@@ -2982,6 +2982,32 @@
    "trend_rank": 20
   },
   {
+   "id": "13424",
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "team": "IND",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 4.83,
+   "season_pts": 42.2,
+   "gp": 11,
+   "ppg": 3.8,
+   "recent": [
+    null,
+    null,
+    null
+   ],
+   "snap_pct": 23,
+   "tgt_pg": 0.6,
+   "rush_pg": 5.3,
+   "opp": "@ TEN",
+   "game_date": "2026-12-20",
+   "game_status": "pre_game",
+   "bye": 13,
+   "depth": "RB2",
+   "trend_rank": 23
+  },
+  {
    "id": "11562",
    "name": "Spencer Rattler",
    "pos": "QB",
@@ -3005,7 +3031,7 @@
    "game_status": "pre_game",
    "bye": 8,
    "depth": "QB1",
-   "trend_rank": 26
+   "trend_rank": 28
   },
   {
    "id": "11648",
@@ -3031,32 +3057,6 @@
    "game_status": "pre_game",
    "bye": 14,
    "depth": "QB1",
-   "trend_rank": 27
-  },
-  {
-   "id": "13424",
-   "name": "Seth McGowan",
-   "pos": "RB",
-   "team": "IND",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 4.83,
-   "season_pts": 42.2,
-   "gp": 11,
-   "ppg": 3.8,
-   "recent": [
-    null,
-    null,
-    null
-   ],
-   "snap_pct": 23,
-   "tgt_pg": 0.6,
-   "rush_pg": 5.3,
-   "opp": "@ TEN",
-   "game_date": "2026-12-20",
-   "game_status": "pre_game",
-   "bye": 13,
-   "depth": "RB2",
    "trend_rank": 30
   },
   {
