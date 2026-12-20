@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:06:31.060383-05:00",
+ "generated_at": "2026-12-20T07:00:11.869129-05:00",
  "nfl_state": {
   "week": 15,
   "season_type": "regular",
@@ -318,7 +318,7 @@
    "team": "HOU",
    "injury": null,
    "injury_detail": null,
-   "proj": 19.7,
+   "proj": 19.56,
    "season_pts": 306.56,
    "gp": 13,
    "ppg": 23.6,
@@ -399,7 +399,7 @@
    "team": "GB",
    "injury": null,
    "injury_detail": null,
-   "proj": 13.42,
+   "proj": 13.43,
    "season_pts": 162.8,
    "gp": 13,
    "ppg": 12.5,
@@ -507,7 +507,7 @@
    "team": "PIT",
    "injury": null,
    "injury_detail": null,
-   "proj": 7.44,
+   "proj": 7.45,
    "season_pts": 44.6,
    "gp": 10,
    "ppg": 4.5,
@@ -561,7 +561,7 @@
    "team": "WAS",
    "injury": null,
    "injury_detail": null,
-   "proj": 8.22,
+   "proj": 8.35,
    "season_pts": 92.0,
    "gp": 13,
    "ppg": 7.1,
@@ -615,7 +615,7 @@
    "team": "PIT",
    "injury": null,
    "injury_detail": null,
-   "proj": 7.52,
+   "proj": 7.38,
    "season_pts": 83.1,
    "gp": 13,
    "ppg": 6.4,
@@ -667,7 +667,7 @@
    "team": "BAL",
    "injury": null,
    "injury_detail": null,
-   "proj": 5.17,
+   "proj": 5.18,
    "season_pts": 80.9,
    "gp": 13,
    "ppg": 6.2,
@@ -684,7 +684,7 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": "RB2",
-   "trend_rank": 28
+   "trend_rank": 29
   },
   {
    "id": "6130",
@@ -724,7 +724,7 @@
    "slot": "QB",
    "id": "9758",
    "name": "C.J. Stroud",
-   "proj": 19.7
+   "proj": 19.56
   },
   {
    "slot": "RB",
@@ -736,13 +736,13 @@
    "slot": "RB",
    "id": "7021",
    "name": "Rico Dowdle",
-   "proj": 7.44
+   "proj": 7.45
   },
   {
    "slot": "WR",
    "id": "12501",
    "name": "Matthew Golden",
-   "proj": 13.42
+   "proj": 13.43
   },
   {
    "slot": "WR",
@@ -766,7 +766,7 @@
    "slot": "FLEX",
    "id": "5846",
    "name": "DK Metcalf",
-   "proj": 7.52
+   "proj": 7.38
   },
   {
    "slot": "K",
@@ -778,11 +778,11 @@
    "slot": "DEF",
    "id": "WAS",
    "name": "WAS D/ST",
-   "proj": 8.22
+   "proj": 8.35
   }
  ],
- "proj_current": 101.86,
- "proj_optimal": 109.38,
+ "proj_current": 101.87,
+ "proj_optimal": 109.25,
  "schedule_results": [
   {
    "week": 1,
@@ -978,7 +978,7 @@
     "game_status": "pre_game",
     "bye": 14,
     "depth": "QB1",
-    "trend_rank": 30,
+    "trend_rank": 31,
     "waiver_note": null
    },
    {
@@ -1015,7 +1015,7 @@
     "team": "BAL",
     "injury": null,
     "injury_detail": null,
-    "proj": 13.88,
+    "proj": 13.67,
     "season_pts": 201.66,
     "gp": 12,
     "ppg": 16.8,
@@ -1151,9 +1151,9 @@
     "injury": null,
     "injury_detail": null,
     "proj": 11.26,
-    "season_pts": 72.0,
-    "gp": 5,
-    "ppg": 14.4,
+    "season_pts": 96.8,
+    "gp": 6,
+    "ppg": 16.1,
     "recent": [
      36.74,
      13.8,
@@ -1161,7 +1161,7 @@
     ],
     "snap_pct": 65,
     "tgt_pg": null,
-    "rush_pg": 4.8,
+    "rush_pg": 4.5,
     "opp": "vs SEA",
     "game_date": "2026-12-19",
     "game_status": "complete",
@@ -1206,7 +1206,7 @@
     "team": "JAX",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.36,
+    "proj": 4.3,
     "season_pts": 64.2,
     "gp": 11,
     "ppg": 5.8,
@@ -1341,7 +1341,7 @@
     "team": "WAS",
     "injury": null,
     "injury_detail": null,
-    "proj": 2.26,
+    "proj": 2.33,
     "season_pts": 61.0,
     "gp": 12,
     "ppg": 5.1,
@@ -1396,8 +1396,8 @@
     "injury": null,
     "injury_detail": null,
     "proj": 3.08,
-    "season_pts": 31.2,
-    "gp": 11,
+    "season_pts": 33.6,
+    "gp": 12,
     "ppg": 2.8,
     "recent": [
      1.2,
@@ -1406,7 +1406,7 @@
     ],
     "snap_pct": 26,
     "tgt_pg": 2.8,
-    "rush_pg": 1.0,
+    "rush_pg": 0.9,
     "opp": "vs CHI",
     "game_date": "2026-12-19",
     "game_status": "complete",
@@ -1449,7 +1449,7 @@
     "team": "GB",
     "injury": null,
     "injury_detail": null,
-    "proj": 3.26,
+    "proj": 3.25,
     "season_pts": 17.7,
     "gp": 8,
     "ppg": 2.2,
@@ -1558,17 +1558,17 @@
     "injury": null,
     "injury_detail": null,
     "proj": 1.74,
-    "season_pts": 23.4,
-    "gp": 9,
-    "ppg": 2.6,
+    "season_pts": 25.1,
+    "gp": 10,
+    "ppg": 2.5,
     "recent": [
      4.6,
      3.1,
      0.0
     ],
     "snap_pct": 41,
-    "tgt_pg": 1.1,
-    "rush_pg": 4.4,
+    "tgt_pg": 1.2,
+    "rush_pg": 4.5,
     "opp": "vs SEA",
     "game_date": "2026-12-19",
     "game_status": "complete",
@@ -1657,7 +1657,34 @@
     "game_status": "complete",
     "bye": 7,
     "depth": "LWR2",
-    "trend_rank": 35,
+    "trend_rank": 36,
+    "waiver_note": null
+   },
+   {
+    "id": "8119",
+    "name": "Jahan Dotson",
+    "pos": "WR",
+    "team": "ATL",
+    "injury": null,
+    "injury_detail": null,
+    "proj": 5.64,
+    "season_pts": 54.3,
+    "gp": 11,
+    "ppg": 4.9,
+    "recent": [
+     null,
+     null,
+     0.7
+    ],
+    "snap_pct": 72,
+    "tgt_pg": 3.9,
+    "rush_pg": null,
+    "opp": "@ WAS",
+    "game_date": "2026-12-20",
+    "game_status": "pre_game",
+    "bye": 11,
+    "depth": "RWR2",
+    "trend_rank": null,
     "waiver_note": null
    },
    {
@@ -1684,33 +1711,6 @@
     "game_status": "pre_game",
     "bye": 14,
     "depth": "LWR1",
-    "trend_rank": null,
-    "waiver_note": null
-   },
-   {
-    "id": "8119",
-    "name": "Jahan Dotson",
-    "pos": "WR",
-    "team": "ATL",
-    "injury": null,
-    "injury_detail": null,
-    "proj": 5.44,
-    "season_pts": 54.3,
-    "gp": 11,
-    "ppg": 4.9,
-    "recent": [
-     null,
-     null,
-     0.7
-    ],
-    "snap_pct": 72,
-    "tgt_pg": 3.9,
-    "rush_pg": null,
-    "opp": "@ WAS",
-    "game_date": "2026-12-20",
-    "game_status": "pre_game",
-    "bye": 11,
-    "depth": "RWR2",
     "trend_rank": null,
     "waiver_note": null
    },
@@ -1742,13 +1742,67 @@
     "waiver_note": null
    },
    {
+    "id": "4039",
+    "name": "Cooper Kupp",
+    "pos": "WR",
+    "team": "SEA",
+    "injury": null,
+    "injury_detail": null,
+    "proj": 4.35,
+    "season_pts": 73.0,
+    "gp": 14,
+    "ppg": 5.2,
+    "recent": [
+     9.8,
+     1.2,
+     6.2
+    ],
+    "snap_pct": 67,
+    "tgt_pg": 3.5,
+    "rush_pg": null,
+    "opp": "@ PHI",
+    "game_date": "2026-12-19",
+    "game_status": "complete",
+    "bye": 11,
+    "depth": "SWR2",
+    "trend_rank": null,
+    "waiver_note": null
+   },
+   {
+    "id": "11637",
+    "name": "Keon Coleman",
+    "pos": "WR",
+    "team": "BUF",
+    "injury": null,
+    "injury_detail": null,
+    "proj": 4.71,
+    "season_pts": 61.0,
+    "gp": 13,
+    "ppg": 4.7,
+    "recent": [
+     0,
+     null,
+     1.5
+    ],
+    "snap_pct": 68,
+    "tgt_pg": 3.9,
+    "rush_pg": null,
+    "opp": "vs CHI",
+    "game_date": "2026-12-19",
+    "game_status": "complete",
+    "bye": 7,
+    "depth": "LWR3",
+    "trend_rank": null,
+    "waiver_note": null
+   },
+   {
     "id": "9502",
     "name": "Tank Dell",
     "pos": "WR",
     "team": "HOU",
     "injury": null,
     "injury_detail": null,
-    "proj": 3.98,
+    "proj": 3.92,
     "season_pts": 37.7,
     "gp": 7,
     "ppg": 5.4,
@@ -1769,67 +1823,13 @@
     "waiver_note": null
    },
    {
-    "id": "4039",
-    "name": "Cooper Kupp",
-    "pos": "WR",
-    "team": "SEA",
-    "injury": null,
-    "injury_detail": null,
-    "proj": 4.35,
-    "season_pts": 62.4,
-    "gp": 13,
-    "ppg": 4.8,
-    "recent": [
-     9.8,
-     1.2,
-     6.2
-    ],
-    "snap_pct": 67,
-    "tgt_pg": 3.2,
-    "rush_pg": null,
-    "opp": "@ PHI",
-    "game_date": "2026-12-19",
-    "game_status": "complete",
-    "bye": 11,
-    "depth": "SWR2",
-    "trend_rank": null,
-    "waiver_note": null
-   },
-   {
-    "id": "11637",
-    "name": "Keon Coleman",
-    "pos": "WR",
-    "team": "BUF",
-    "injury": null,
-    "injury_detail": null,
-    "proj": 4.71,
-    "season_pts": 52.7,
-    "gp": 12,
-    "ppg": 4.4,
-    "recent": [
-     0,
-     null,
-     1.5
-    ],
-    "snap_pct": 68,
-    "tgt_pg": 3.8,
-    "rush_pg": null,
-    "opp": "vs CHI",
-    "game_date": "2026-12-19",
-    "game_status": "complete",
-    "bye": 7,
-    "depth": "LWR3",
-    "trend_rank": null,
-    "waiver_note": null
-   },
-   {
     "id": "8135",
     "name": "Treylon Burks",
     "pos": "WR",
     "team": "WAS",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.49,
+    "proj": 4.58,
     "season_pts": 50.4,
     "gp": 11,
     "ppg": 4.6,
@@ -1874,7 +1874,7 @@
     "bye": 8,
     "depth": "RWR3",
     "trend_rank": null,
-    "waiver_note": "recently dropped (1.5d ago) - likely on waivers"
+    "waiver_note": "recently dropped (1.8d ago) - likely on waivers"
    },
    {
     "id": "7571",
@@ -1883,7 +1883,7 @@
     "team": "BAL",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.46,
+    "proj": 4.44,
     "season_pts": 52.3,
     "gp": 12,
     "ppg": 4.4,
@@ -1911,8 +1911,8 @@
     "injury": null,
     "injury_detail": null,
     "proj": 4.39,
-    "season_pts": 54.4,
-    "gp": 13,
+    "season_pts": 59.0,
+    "gp": 14,
     "ppg": 4.2,
     "recent": [
      2.0,
@@ -1920,7 +1920,7 @@
      11.5
     ],
     "snap_pct": 60,
-    "tgt_pg": 4.7,
+    "tgt_pg": 4.8,
     "rush_pg": 0.2,
     "opp": "@ BUF",
     "game_date": "2026-12-19",
@@ -2048,8 +2048,8 @@
     "injury": null,
     "injury_detail": null,
     "proj": 4.71,
-    "season_pts": 59.9,
-    "gp": 13,
+    "season_pts": 64.9,
+    "gp": 14,
     "ppg": 4.6,
     "recent": [
      1.6,
@@ -2074,7 +2074,7 @@
     "team": "JAX",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.52,
+    "proj": 4.51,
     "season_pts": 55.9,
     "gp": 12,
     "ppg": 4.7,
@@ -2091,7 +2091,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": "TE1",
-    "trend_rank": 60,
+    "trend_rank": null,
     "waiver_note": null
    },
    {
@@ -2128,7 +2128,7 @@
     "team": "HOU",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.18,
+    "proj": 4.11,
     "season_pts": 56.8,
     "gp": 13,
     "ppg": 4.4,
@@ -2236,7 +2236,7 @@
     "team": "PIT",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.02,
+    "proj": 3.95,
     "season_pts": 52.1,
     "gp": 13,
     "ppg": 4.0,
@@ -2309,7 +2309,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "K1",
-    "trend_rank": 38,
+    "trend_rank": 37,
     "waiver_note": null
    },
    {
@@ -2336,7 +2336,7 @@
     "game_status": "pre_game",
     "bye": 5,
     "depth": "K1",
-    "trend_rank": 55,
+    "trend_rank": 54,
     "waiver_note": null
    },
    {
@@ -2363,7 +2363,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": "K1",
-    "trend_rank": 16,
+    "trend_rank": 15,
     "waiver_note": null
    },
    {
@@ -2373,7 +2373,7 @@
     "team": "PIT",
     "injury": "Questionable",
     "injury_detail": "Back",
-    "proj": 5.89,
+    "proj": 5.84,
     "season_pts": 123.0,
     "gp": 13,
     "ppg": 9.5,
@@ -2444,7 +2444,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "K1",
-    "trend_rank": null,
+    "trend_rank": 60,
     "waiver_note": null
    },
    {
@@ -2500,7 +2500,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": null,
-    "trend_rank": 54,
+    "trend_rank": 55,
     "waiver_note": null
    },
    {
@@ -2527,7 +2527,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": null,
-    "trend_rank": 32,
+    "trend_rank": 33,
     "waiver_note": null
    },
    {
@@ -2554,34 +2554,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": null,
-    "trend_rank": 37,
-    "waiver_note": null
-   },
-   {
-    "id": "BUF",
-    "name": "BUF D/ST",
-    "pos": "DEF",
-    "team": "BUF",
-    "injury": null,
-    "injury_detail": null,
-    "proj": 5.87,
-    "season_pts": 84.0,
-    "gp": 13,
-    "ppg": 6.5,
-    "recent": [
-     5.0,
-     6.0,
-     -4.0
-    ],
-    "snap_pct": null,
-    "tgt_pg": null,
-    "rush_pg": null,
-    "opp": "vs CHI",
-    "game_date": "2026-12-19",
-    "game_status": "complete",
-    "bye": 7,
-    "depth": null,
-    "trend_rank": null,
+    "trend_rank": 38,
     "waiver_note": null
    },
    {
@@ -2618,7 +2591,7 @@
     "team": "BAL",
     "injury": null,
     "injury_detail": null,
-    "proj": 6.71,
+    "proj": 6.64,
     "season_pts": 73.0,
     "gp": 13,
     "ppg": 5.6,
@@ -2634,6 +2607,33 @@
     "game_date": "2026-12-20",
     "game_status": "pre_game",
     "bye": 13,
+    "depth": null,
+    "trend_rank": null,
+    "waiver_note": null
+   },
+   {
+    "id": "BUF",
+    "name": "BUF D/ST",
+    "pos": "DEF",
+    "team": "BUF",
+    "injury": null,
+    "injury_detail": null,
+    "proj": 5.87,
+    "season_pts": 88.0,
+    "gp": 14,
+    "ppg": 6.3,
+    "recent": [
+     5.0,
+     6.0,
+     -4.0
+    ],
+    "snap_pct": null,
+    "tgt_pg": null,
+    "rush_pg": null,
+    "opp": "vs CHI",
+    "game_date": "2026-12-19",
+    "game_status": "complete",
+    "bye": 7,
     "depth": null,
     "trend_rank": null,
     "waiver_note": null
@@ -2728,7 +2728,7 @@
    "team": "JAX",
    "injury": null,
    "injury_detail": null,
-   "proj": 12.7,
+   "proj": 12.58,
    "season_pts": 0.32,
    "gp": 2,
    "ppg": 0.2,
@@ -2927,7 +2927,7 @@
    "game_status": "pre_game",
    "bye": 11,
    "depth": "K1",
-   "trend_rank": 16
+   "trend_rank": 15
   },
   {
    "id": "11562",
@@ -2956,32 +2956,6 @@
    "trend_rank": 21
   },
   {
-   "id": "11648",
-   "name": "Kedon Slovis",
-   "pos": "QB",
-   "team": "ARI",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 16.91,
-   "season_pts": 36.18,
-   "gp": 2,
-   "ppg": 18.1,
-   "recent": [
-    8.82,
-    27.36,
-    null
-   ],
-   "snap_pct": 61,
-   "tgt_pg": null,
-   "rush_pg": 2.0,
-   "opp": "vs NYJ",
-   "game_date": "2026-12-20",
-   "game_status": "pre_game",
-   "bye": 14,
-   "depth": "QB1",
-   "trend_rank": 30
-  },
-  {
    "id": "11762",
    "name": "Anthony Gould",
    "pos": "WR",
@@ -3005,6 +2979,32 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": "SWR2",
+   "trend_rank": 28
+  },
+  {
+   "id": "11648",
+   "name": "Kedon Slovis",
+   "pos": "QB",
+   "team": "ARI",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 16.91,
+   "season_pts": 36.18,
+   "gp": 2,
+   "ppg": 18.1,
+   "recent": [
+    8.82,
+    27.36,
+    null
+   ],
+   "snap_pct": 61,
+   "tgt_pg": null,
+   "rush_pg": 2.0,
+   "opp": "vs NYJ",
+   "game_date": "2026-12-20",
+   "game_status": "pre_game",
+   "bye": 14,
+   "depth": "QB1",
    "trend_rank": 31
   },
   {
@@ -3031,7 +3031,7 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": null,
-   "trend_rank": 32
+   "trend_rank": 33
   },
   {
    "id": "4144",
@@ -3040,7 +3040,7 @@
    "team": "GB",
    "injury": null,
    "injury_detail": null,
-   "proj": 3.91,
+   "proj": 3.92,
    "season_pts": 9.4,
    "gp": 12,
    "ppg": 0.8,
@@ -3060,43 +3060,43 @@
    "trend_rank": 34
   },
   {
-   "id": "9754",
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "team": "LAC",
+   "id": "11237",
+   "name": "Jacob Saylors",
+   "pos": "RB",
+   "team": "DET",
    "injury": null,
    "injury_detail": null,
-   "proj": 6.13,
-   "season_pts": 64.3,
-   "gp": 13,
-   "ppg": 4.9,
+   "proj": 3.1,
+   "season_pts": 1.4,
+   "gp": 12,
+   "ppg": 0.1,
    "recent": [
-    2.2,
-    1.9,
-    19.6
+    0.0,
+    0.0,
+    0.5
    ],
-   "snap_pct": 78,
-   "tgt_pg": 4.4,
-   "rush_pg": 0.3,
-   "opp": "vs SF",
-   "game_date": "2026-12-17",
-   "game_status": "complete",
-   "bye": 7,
-   "depth": "LWR2",
+   "snap_pct": 3,
+   "tgt_pg": 0.1,
+   "rush_pg": 0.2,
+   "opp": "@ MIN",
+   "game_date": "2026-12-20",
+   "game_status": "pre_game",
+   "bye": 6,
+   "depth": "RB2",
    "trend_rank": 35
   }
  ],
  "positional_strength": {
   "1": {
    "QB": 25.2,
-   "RB": 22.5,
-   "WR": 32.1,
+   "RB": 22.4,
+   "WR": 33.9,
    "TE": 6.3
   },
   "2": {
    "QB": 17.9,
    "RB": 39.6,
-   "WR": 28.9,
+   "WR": 29.0,
    "TE": 11.7
   },
   "3": {
@@ -3106,21 +3106,21 @@
    "TE": 10.2
   },
   "4": {
-   "QB": 25.7,
-   "RB": 24.8,
+   "QB": 26.8,
+   "RB": 24.2,
    "WR": 23.8,
    "TE": 9.4
   },
   "5": {
    "QB": 20.5,
    "RB": 35.9,
-   "WR": 25.4,
+   "WR": 25.8,
    "TE": 7.4
   },
   "6": {
    "QB": 22.4,
    "RB": 26.2,
-   "WR": 34.6,
+   "WR": 34.2,
    "TE": 5.3
   },
   "7": {
@@ -3138,7 +3138,7 @@
   "9": {
    "QB": 27.4,
    "RB": 24.6,
-   "WR": 27.3,
+   "WR": 28.3,
    "TE": 10.0
   },
   "10": {
@@ -3148,10 +3148,10 @@
    "TE": 6.3
   },
   "11": {
-   "QB": 22.2,
-   "RB": 28.5,
+   "QB": 23.2,
+   "RB": 28.1,
    "WR": 24.5,
-   "TE": 6.3
+   "TE": 5.9
   },
   "12": {
    "QB": 21.9,
@@ -3169,45 +3169,45 @@
   },
   "9": {
    "QB": 2,
-   "RB": 9,
+   "RB": 8,
    "WR": 8,
    "TE": 3
   },
   "4": {
    "QB": 3,
-   "RB": 8,
+   "RB": 9,
    "WR": 12,
    "TE": 4
   },
   "1": {
    "QB": 4,
    "RB": 11,
-   "WR": 4,
+   "WR": 2,
    "TE": 7
   },
   "10": {
    "QB": 5,
-   "RB": 5,
+   "RB": 4,
    "WR": 9,
    "TE": 8
   },
   "3": {
    "QB": 6,
    "RB": 6,
-   "WR": 3,
+   "WR": 4,
    "TE": 2
   },
-  "6": {
+  "11": {
    "QB": 7,
+   "RB": 5,
+   "WR": 11,
+   "TE": 9
+  },
+  "6": {
+   "QB": 8,
    "RB": 7,
    "WR": 1,
    "TE": 10
-  },
-  "11": {
-   "QB": 8,
-   "RB": 4,
-   "WR": 11,
-   "TE": 9
   },
   "12": {
    "QB": 9,
@@ -3224,7 +3224,7 @@
   "8": {
    "QB": 11,
    "RB": 12,
-   "WR": 2,
+   "WR": 3,
    "TE": 5
   },
   "2": {
@@ -3260,7 +3260,7 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
-     "ppg": 13.8,
+     "ppg": 13.7,
      "injury": null,
      "bye": 10
     },
@@ -3316,7 +3316,7 @@
      "name": "DeVonta Smith",
      "pos": "WR",
      "team": "PHI",
-     "ppg": 11.4,
+     "ppg": 11.9,
      "injury": null,
      "bye": 10
     },
@@ -3324,7 +3324,7 @@
      "name": "DJ Moore",
      "pos": "WR",
      "team": "BUF",
-     "ppg": 8.1,
+     "ppg": 9.4,
      "injury": null,
      "bye": 7
     },
@@ -3427,7 +3427,7 @@
      "name": "Rome Odunze",
      "pos": "WR",
      "team": "CHI",
-     "ppg": 8.7,
+     "ppg": 8.8,
      "injury": null,
      "bye": 10
     },
@@ -3483,7 +3483,7 @@
      "name": "Cairo Santos",
      "pos": "K",
      "team": "CHI",
-     "ppg": 8.9,
+     "ppg": 8.5,
      "injury": null,
      "bye": 10
     },
@@ -3641,7 +3641,7 @@
      "name": "Josh Allen",
      "pos": "QB",
      "team": "BUF",
-     "ppg": 25.7,
+     "ppg": 26.8,
      "injury": null,
      "bye": 7
     },
@@ -3657,7 +3657,7 @@
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
-     "ppg": 11.2,
+     "ppg": 10.6,
      "injury": "Questionable",
      "bye": 11
     },
@@ -3840,7 +3840,7 @@
      "name": "Luther Burden III",
      "pos": "WR",
      "team": "CHI",
-     "ppg": 8.4,
+     "ppg": 8.8,
      "injury": null,
      "bye": 10
     },
@@ -3896,7 +3896,7 @@
      "name": "PHI D/ST",
      "pos": "DEF",
      "team": "PHI",
-     "ppg": 5.5,
+     "ppg": 5.4,
      "injury": null,
      "bye": 10
     }
@@ -3975,7 +3975,7 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "ppg": 18.6,
+     "ppg": 18.2,
      "injury": null,
      "bye": 11
     },
@@ -4046,7 +4046,7 @@
      "name": "Sam Darnold",
      "pos": "QB",
      "team": "SEA",
-     "ppg": 17.7,
+     "ppg": 18.0,
      "injury": null,
      "bye": 11
     },
@@ -4293,7 +4293,7 @@
      "name": "Tyler Bass",
      "pos": "K",
      "team": "BUF",
-     "ppg": 10.2,
+     "ppg": 10.1,
      "injury": null,
      "bye": 7
     },
@@ -4340,7 +4340,7 @@
      "name": "Saquon Barkley",
      "pos": "RB",
      "team": "PHI",
-     "ppg": 8.5,
+     "ppg": 8.3,
      "injury": null,
      "bye": 10
     },
@@ -4380,7 +4380,7 @@
      "name": "Khalil Shakir",
      "pos": "WR",
      "team": "BUF",
-     "ppg": 7.0,
+     "ppg": 8.0,
      "injury": null,
      "bye": 7
     },
@@ -4428,7 +4428,7 @@
      "name": "SEA D/ST",
      "pos": "DEF",
      "team": "SEA",
-     "ppg": 9.1,
+     "ppg": 8.9,
      "injury": null,
      "bye": 11
     },
@@ -4491,7 +4491,7 @@
      "name": "Kyle Monangai",
      "pos": "RB",
      "team": "CHI",
-     "ppg": 11.6,
+     "ppg": 11.7,
      "injury": null,
      "bye": 10
     },
@@ -4563,7 +4563,7 @@
      "name": "CHI D/ST",
      "pos": "DEF",
      "team": "CHI",
-     "ppg": 8.5,
+     "ppg": 8.2,
      "injury": null,
      "bye": 10
     }
@@ -4578,7 +4578,7 @@
      "name": "Caleb Williams",
      "pos": "QB",
      "team": "CHI",
-     "ppg": 22.2,
+     "ppg": 23.2,
      "injury": null,
      "bye": 10
     },
@@ -4594,7 +4594,7 @@
      "name": "James Cook III",
      "pos": "RB",
      "team": "BUF",
-     "ppg": 17.5,
+     "ppg": 17.1,
      "injury": null,
      "bye": 7
     },
@@ -4666,7 +4666,7 @@
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
-     "ppg": 6.3,
+     "ppg": 5.9,
      "injury": null,
      "bye": 7
     },
@@ -4674,7 +4674,7 @@
      "name": "Jason Myers",
      "pos": "K",
      "team": "SEA",
-     "ppg": 7.8,
+     "ppg": 8.3,
      "injury": null,
      "bye": 11
     },
@@ -4785,7 +4785,7 @@
      "name": "Makai Lemon",
      "pos": "WR",
      "team": "PHI",
-     "ppg": 4.2,
+     "ppg": 4.4,
      "injury": null,
      "bye": 10
     },
