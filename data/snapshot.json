@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:09:01.854180-05:00",
+ "generated_at": "2026-12-21T03:44:36.519757-05:00",
  "nfl_state": {
   "week": 15,
   "season_type": "regular",
@@ -551,7 +551,7 @@
    "game_status": "complete",
    "bye": 11,
    "depth": "K1",
-   "trend_rank": 18
+   "trend_rank": 25
   },
   {
    "slot": "DEF",
@@ -578,7 +578,7 @@
    "game_status": "complete",
    "bye": 7,
    "depth": null,
-   "trend_rank": 6
+   "trend_rank": 7
   }
  ],
  "my_bench": [
@@ -684,7 +684,7 @@
    "game_status": "complete",
    "bye": 13,
    "depth": "RB2",
-   "trend_rank": 40
+   "trend_rank": 39
   },
   {
    "id": "6130",
@@ -924,7 +924,7 @@
     "game_status": "complete",
     "bye": 11,
     "depth": "QB1",
-    "trend_rank": 25,
+    "trend_rank": 31,
     "waiver_note": null
    },
    {
@@ -978,7 +978,7 @@
     "game_status": "complete",
     "bye": 13,
     "depth": "QB1",
-    "trend_rank": 20,
+    "trend_rank": 12,
     "waiver_note": null
    },
    {
@@ -1059,7 +1059,7 @@
     "game_status": "complete",
     "bye": 6,
     "depth": "QB1",
-    "trend_rank": 45,
+    "trend_rank": 48,
     "waiver_note": null
    },
    {
@@ -1140,7 +1140,7 @@
     "game_status": "complete",
     "bye": 8,
     "depth": "QB1",
-    "trend_rank": 23,
+    "trend_rank": 28,
     "waiver_note": null
    },
    {
@@ -1223,7 +1223,7 @@
     "game_status": "complete",
     "bye": 11,
     "depth": "RB2",
-    "trend_rank": 21,
+    "trend_rank": 14,
     "waiver_note": null
    },
    {
@@ -1331,7 +1331,7 @@
     "game_status": "complete",
     "bye": 13,
     "depth": "RB2",
-    "trend_rank": 13,
+    "trend_rank": 18,
     "waiver_note": null
    },
    {
@@ -1603,7 +1603,7 @@
     "game_status": "complete",
     "bye": 13,
     "depth": "RWR1",
-    "trend_rank": 56,
+    "trend_rank": 53,
     "waiver_note": null
    },
    {
@@ -1657,7 +1657,7 @@
     "game_status": "complete",
     "bye": 7,
     "depth": "LWR2",
-    "trend_rank": 52,
+    "trend_rank": 44,
     "waiver_note": null
    },
    {
@@ -2145,7 +2145,7 @@
     "game_status": "complete",
     "bye": 10,
     "depth": "TE1",
-    "trend_rank": 12,
+    "trend_rank": 13,
     "waiver_note": null
    },
    {
@@ -2336,7 +2336,7 @@
     "game_status": "pre_game",
     "bye": 5,
     "depth": "K1",
-    "trend_rank": 31,
+    "trend_rank": 32,
     "waiver_note": null
    },
    {
@@ -2390,7 +2390,7 @@
     "game_status": "complete",
     "bye": 10,
     "depth": "K1",
-    "trend_rank": 47,
+    "trend_rank": 49,
     "waiver_note": null
    },
    {
@@ -2417,7 +2417,7 @@
     "game_status": "complete",
     "bye": 10,
     "depth": "K1",
-    "trend_rank": 37,
+    "trend_rank": 36,
     "waiver_note": null
    },
    {
@@ -2554,7 +2554,7 @@
     "game_status": "complete",
     "bye": 8,
     "depth": null,
-    "trend_rank": 55,
+    "trend_rank": 56,
     "waiver_note": null
    },
    {
@@ -2852,58 +2852,6 @@
    "trend_rank": 11
   },
   {
-   "id": "8111",
-   "name": "Cade Otton",
-   "pos": "TE",
-   "team": "TB",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 4.88,
-   "season_pts": 46.2,
-   "gp": 13,
-   "ppg": 3.6,
-   "recent": [
-    6.0,
-    5.8,
-    12.5
-   ],
-   "snap_pct": 93,
-   "tgt_pg": 4.8,
-   "rush_pg": null,
-   "opp": "vs NO",
-   "game_date": "2026-12-20",
-   "game_status": "complete",
-   "bye": 10,
-   "depth": "TE1",
-   "trend_rank": 12
-  },
-  {
-   "id": "13424",
-   "name": "Seth McGowan",
-   "pos": "RB",
-   "team": "IND",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 4.69,
-   "season_pts": 42.2,
-   "gp": 11,
-   "ppg": 3.8,
-   "recent": [
-    null,
-    null,
-    null
-   ],
-   "snap_pct": 23,
-   "tgt_pg": 0.6,
-   "rush_pg": 5.3,
-   "opp": "@ TEN",
-   "game_date": "2026-12-20",
-   "game_status": "complete",
-   "bye": 13,
-   "depth": "RB2",
-   "trend_rank": 13
-  },
-  {
    "id": "13269",
    "name": "Fernando Mendoza",
    "pos": "QB",
@@ -2927,7 +2875,33 @@
    "game_status": "complete",
    "bye": 13,
    "depth": "QB1",
-   "trend_rank": 20
+   "trend_rank": 12
+  },
+  {
+   "id": "8111",
+   "name": "Cade Otton",
+   "pos": "TE",
+   "team": "TB",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 4.88,
+   "season_pts": 46.2,
+   "gp": 13,
+   "ppg": 3.6,
+   "recent": [
+    6.0,
+    5.8,
+    12.5
+   ],
+   "snap_pct": 93,
+   "tgt_pg": 4.8,
+   "rush_pg": null,
+   "opp": "vs NO",
+   "game_date": "2026-12-20",
+   "game_status": "complete",
+   "bye": 10,
+   "depth": "TE1",
+   "trend_rank": 13
   },
   {
    "id": "8154",
@@ -2953,33 +2927,59 @@
    "game_status": "complete",
    "bye": 11,
    "depth": "RB2",
-   "trend_rank": 21
+   "trend_rank": 14
   },
   {
-   "id": "11562",
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "team": "NO",
+   "id": "13424",
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "team": "IND",
    "injury": null,
    "injury_detail": null,
-   "proj": 15.0,
-   "season_pts": 51.94,
-   "gp": 4,
-   "ppg": 13.0,
+   "proj": 4.69,
+   "season_pts": 42.2,
+   "gp": 11,
+   "ppg": 3.8,
    "recent": [
-    0.0,
-    17.06,
-    34.88
+    null,
+    null,
+    null
    ],
-   "snap_pct": 15,
-   "tgt_pg": null,
-   "rush_pg": 2.0,
-   "opp": "@ TB",
+   "snap_pct": 23,
+   "tgt_pg": 0.6,
+   "rush_pg": 5.3,
+   "opp": "@ TEN",
    "game_date": "2026-12-20",
    "game_status": "complete",
-   "bye": 8,
-   "depth": "QB1",
-   "trend_rank": 23
+   "bye": 13,
+   "depth": "RB2",
+   "trend_rank": 18
+  },
+  {
+   "id": "12502",
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "team": "TEN",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 3.68,
+   "season_pts": 32.5,
+   "gp": 13,
+   "ppg": 2.5,
+   "recent": [
+    2.5,
+    0,
+    6.3
+   ],
+   "snap_pct": 79,
+   "tgt_pg": 3.7,
+   "rush_pg": null,
+   "opp": "vs IND",
+   "game_date": "2026-12-20",
+   "game_status": "complete",
+   "bye": 9,
+   "depth": "TE1",
+   "trend_rank": 20
   },
   {
    "id": "6083",
@@ -3008,6 +3008,32 @@
    "trend_rank": 24
   },
   {
+   "id": "11562",
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "team": "NO",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 15.0,
+   "season_pts": 51.94,
+   "gp": 4,
+   "ppg": 13.0,
+   "recent": [
+    0.0,
+    17.06,
+    34.88
+   ],
+   "snap_pct": 15,
+   "tgt_pg": null,
+   "rush_pg": 2.0,
+   "opp": "@ TB",
+   "game_date": "2026-12-20",
+   "game_status": "complete",
+   "bye": 8,
+   "depth": "QB1",
+   "trend_rank": 28
+  },
+  {
    "id": "421",
    "name": "Matthew Stafford",
    "pos": "QB",
@@ -3031,33 +3057,7 @@
    "game_status": "complete",
    "bye": 11,
    "depth": "QB1",
-   "trend_rank": 25
-  },
-  {
-   "id": "12502",
-   "name": "Gunnar Helm",
-   "pos": "TE",
-   "team": "TEN",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 3.68,
-   "season_pts": 32.5,
-   "gp": 13,
-   "ppg": 2.5,
-   "recent": [
-    2.5,
-    0,
-    6.3
-   ],
-   "snap_pct": 79,
-   "tgt_pg": 3.7,
-   "rush_pg": null,
-   "opp": "vs IND",
-   "game_date": "2026-12-20",
-   "game_status": "complete",
-   "bye": 9,
-   "depth": "TE1",
-   "trend_rank": 28
+   "trend_rank": 31
   },
   {
    "id": "1264",
@@ -3083,7 +3083,7 @@
    "game_status": "pre_game",
    "bye": 5,
    "depth": "K1",
-   "trend_rank": 31
+   "trend_rank": 32
   }
  ],
  "positional_strength": {
