@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:08:07.535762-05:00",
+ "generated_at": "2026-12-23T04:48:08.047718-05:00",
  "nfl_state": {
   "week": 16,
   "leg": 16,
@@ -8,7 +8,7 @@
   "league_season": "2026",
   "previous_season": "2025",
   "season_start_date": "2026-09-09",
-  "display_week": 15,
+  "display_week": 16,
   "league_create_season": "2027",
   "season_has_scores": true
  },
@@ -84,7 +84,7 @@
    "trade_review_days": 2,
    "bench_lock": 0,
    "offseason_adds": 0,
-   "leg": 15,
+   "leg": 16,
    "reserve_slots": 2,
    "reserve_allow_cov": 0,
    "daily_waivers_last_ran": 2
@@ -150,7 +150,7 @@
    "pf": 1602.48,
    "pa": 1309.14,
    "max_pf": 1769.6,
-   "waiver_position": 12,
+   "waiver_position": 11,
    "faab_left": 100,
    "rank": 1
   },
@@ -164,7 +164,7 @@
    "pf": 1592.22,
    "pa": 1517.44,
    "max_pf": 1759.86,
-   "waiver_position": 11,
+   "waiver_position": 12,
    "faab_left": 100,
    "rank": 2
   },
@@ -389,7 +389,7 @@
    "game_status": "pre_game",
    "bye": 9,
    "depth": "RB2",
-   "trend_rank": 37
+   "trend_rank": 35
   },
   {
    "slot": "WR",
@@ -684,7 +684,7 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": "RB2",
-   "trend_rank": 27
+   "trend_rank": 22
   },
   {
    "id": "6130",
@@ -951,7 +951,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "QB1",
-    "trend_rank": 17,
+    "trend_rank": 16,
     "waiver_note": null
    },
    {
@@ -961,7 +961,7 @@
     "team": "MIA",
     "injury": null,
     "injury_detail": null,
-    "proj": 18.23,
+    "proj": 18.24,
     "season_pts": 131.24,
     "gp": 9,
     "ppg": 14.6,
@@ -978,7 +978,7 @@
     "game_status": "pre_game",
     "bye": 6,
     "depth": "QB1",
-    "trend_rank": 57,
+    "trend_rank": 56,
     "waiver_note": null
    },
    {
@@ -1069,7 +1069,7 @@
     "team": "BAL",
     "injury": null,
     "injury_detail": null,
-    "proj": 14.83,
+    "proj": 14.84,
     "season_pts": 207.0,
     "gp": 13,
     "ppg": 15.9,
@@ -1277,7 +1277,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "RB2",
-    "trend_rank": 40,
+    "trend_rank": 38,
     "waiver_note": null
    },
    {
@@ -1607,31 +1607,31 @@
     "waiver_note": null
    },
    {
-    "id": "13670",
-    "name": "Harrison Wallace III",
+    "id": "11834",
+    "name": "Devaughn Vele",
     "pos": "WR",
-    "team": "ARI",
+    "team": "NO",
     "injury": null,
     "injury_detail": null,
-    "proj": 7.42,
-    "season_pts": 35.3,
-    "gp": 6,
-    "ppg": 5.9,
+    "proj": 5.5,
+    "season_pts": 84.3,
+    "gp": 14,
+    "ppg": 6.0,
     "recent": [
-     11.4,
-     null,
-     14.4
+     9.0,
+     3.1,
+     0.0
     ],
-    "snap_pct": 49,
-    "tgt_pg": 5.5,
+    "snap_pct": 91,
+    "tgt_pg": 5.6,
     "rush_pg": null,
-    "opp": "@ NO",
+    "opp": "vs ARI",
     "game_date": "2026-12-27",
     "game_status": "pre_game",
-    "bye": 14,
-    "depth": "LWR1",
+    "bye": 8,
+    "depth": "SWR2",
     "trend_rank": null,
-    "waiver_note": null
+    "waiver_note": "recently dropped (0.1d ago) - likely on waivers"
    },
    {
     "id": "9754",
@@ -1684,7 +1684,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": "RWR2",
-    "trend_rank": 44,
+    "trend_rank": 48,
     "waiver_note": null
    },
    {
@@ -1900,7 +1900,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": "SWR3",
-    "trend_rank": 47,
+    "trend_rank": 44,
     "waiver_note": null
    },
    {
@@ -2037,7 +2037,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": "TE1",
-    "trend_rank": 33,
+    "trend_rank": 30,
     "waiver_note": null
    },
    {
@@ -2064,7 +2064,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "TE1",
-    "trend_rank": 35,
+    "trend_rank": 33,
     "waiver_note": null
    },
    {
@@ -2282,7 +2282,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "K1",
-    "trend_rank": 10,
+    "trend_rank": 11,
     "waiver_note": null
    },
    {
@@ -2309,7 +2309,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "K1",
-    "trend_rank": 34,
+    "trend_rank": 36,
     "waiver_note": null
    },
    {
@@ -2336,7 +2336,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "K1",
-    "trend_rank": 50,
+    "trend_rank": 49,
     "waiver_note": null
    },
    {
@@ -2363,7 +2363,7 @@
     "game_status": "pre_game",
     "bye": 5,
     "depth": "K1",
-    "trend_rank": 58,
+    "trend_rank": null,
     "waiver_note": null
    },
    {
@@ -2390,7 +2390,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "K1",
-    "trend_rank": 38,
+    "trend_rank": 34,
     "waiver_note": null
    },
    {
@@ -2527,7 +2527,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": null,
-    "trend_rank": 28,
+    "trend_rank": 25,
     "waiver_note": null
    },
    {
@@ -2554,7 +2554,7 @@
     "game_status": "pre_game",
     "bye": 5,
     "depth": null,
-    "trend_rank": null,
+    "trend_rank": 57,
     "waiver_note": null
    },
    {
@@ -2581,7 +2581,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": null,
-    "trend_rank": 48,
+    "trend_rank": 42,
     "waiver_note": null
    },
    {
@@ -2635,7 +2635,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": null,
-    "trend_rank": 36,
+    "trend_rank": 37,
     "waiver_note": null
    },
    {
@@ -2823,7 +2823,7 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": "K1",
-   "trend_rank": 10
+   "trend_rank": 11
   },
   {
    "id": "9225",
@@ -2875,7 +2875,7 @@
    "game_status": "pre_game",
    "bye": 10,
    "depth": "QB1",
-   "trend_rank": 15
+   "trend_rank": 14
   },
   {
    "id": "11562",
@@ -2901,7 +2901,7 @@
    "game_status": "pre_game",
    "bye": 8,
    "depth": "QB1",
-   "trend_rank": 17
+   "trend_rank": 16
   },
   {
    "id": "9754",
@@ -2979,7 +2979,7 @@
    "game_status": "pre_game",
    "bye": 6,
    "depth": "LWR3",
-   "trend_rank": 22
+   "trend_rank": 21
   },
   {
    "id": "13421",
@@ -3031,7 +3031,7 @@
    "game_status": "pre_game",
    "bye": 13,
    "depth": null,
-   "trend_rank": 28
+   "trend_rank": 25
   },
   {
    "id": "9480",
@@ -3057,33 +3057,33 @@
    "game_status": "pre_game",
    "bye": 7,
    "depth": "TE1",
-   "trend_rank": 33
+   "trend_rank": 30
   },
   {
-   "id": "5119",
-   "name": "Jason Sanders",
-   "pos": "K",
-   "team": "NYJ",
+   "id": "7002",
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "team": "NO",
    "injury": null,
    "injury_detail": null,
-   "proj": 6.18,
-   "season_pts": 148.0,
-   "gp": 14,
-   "ppg": 10.6,
+   "proj": 5.29,
+   "season_pts": 66.5,
+   "gp": 13,
+   "ppg": 5.1,
    "recent": [
-    null,
-    18.0,
-    9.0
+    0.3,
+    7.0,
+    5.5
    ],
-   "snap_pct": null,
-   "tgt_pg": null,
+   "snap_pct": 60,
+   "tgt_pg": 4.8,
    "rush_pg": null,
-   "opp": "vs NE",
+   "opp": "vs ARI",
    "game_date": "2026-12-27",
    "game_status": "pre_game",
-   "bye": 13,
-   "depth": "K1",
-   "trend_rank": 34
+   "bye": 8,
+   "depth": "TE1",
+   "trend_rank": 33
   }
  ],
  "positional_strength": {
@@ -3724,14 +3724,6 @@
      "ppg": 9.2,
      "injury": null,
      "bye": 14
-    },
-    {
-     "name": "Tyler Higbee",
-     "pos": "TE",
-     "team": "LAR",
-     "ppg": 3.4,
-     "injury": null,
-     "bye": 11
     },
     {
      "name": "Evan McPherson",
@@ -4385,12 +4377,12 @@
      "bye": 7
     },
     {
-     "name": "Devaughn Vele",
+     "name": "Harrison Wallace III",
      "pos": "WR",
-     "team": "NO",
-     "ppg": 6.0,
+     "team": "ARI",
+     "ppg": 5.9,
      "injury": null,
-     "bye": 8
+     "bye": 14
     },
     {
      "name": "Konata Mumpfield",
@@ -4834,6 +4826,32 @@
  ],
  "transactions": [
   {
+   "when": "Wed 12/23 03:15",
+   "type": "waiver",
+   "teams": [
+    "Electrical Substation"
+   ],
+   "adds": {
+    "Harrison Wallace III": "Electrical Substation"
+   },
+   "drops": {
+    "Devaughn Vele": "Electrical Substation"
+   },
+   "faab": null
+  },
+  {
+   "when": "Tue 12/22 23:41",
+   "type": "free_agent",
+   "teams": [
+    "Aiyukidding Me?"
+   ],
+   "adds": {},
+   "drops": {
+    "Tyler Higbee": "Aiyukidding Me?"
+   },
+   "faab": null
+  },
+  {
    "when": "Sat 12/19 09:55",
    "type": "free_agent",
    "teams": [
@@ -5142,7 +5160,8 @@
  ],
  "warnings": [],
  "observed_waiver_runs": [
-  "Wed 12/16 03:15"
+  "Wed 12/16 03:15",
+  "Wed 12/23 03:15"
  ],
  "my_upcoming_byes": {}
 }
