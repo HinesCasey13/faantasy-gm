@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:50:09.197357-05:00",
+ "generated_at": "2026-12-26T12:59:27.531920-05:00",
  "nfl_state": {
   "week": 16,
   "leg": 16,
@@ -372,7 +372,7 @@
    "team": "PIT",
    "injury": null,
    "injury_detail": null,
-   "proj": 9.21,
+   "proj": 9.45,
    "season_pts": 48.4,
    "gp": 11,
    "ppg": 4.4,
@@ -507,7 +507,7 @@
    "team": "PIT",
    "injury": null,
    "injury_detail": null,
-   "proj": 5.8,
+   "proj": 5.92,
    "season_pts": 89.8,
    "gp": 14,
    "ppg": 6.4,
@@ -561,7 +561,7 @@
    "team": "WAS",
    "injury": null,
    "injury_detail": null,
-   "proj": 5.56,
+   "proj": 5.55,
    "season_pts": 105.0,
    "gp": 14,
    "ppg": 7.5,
@@ -587,8 +587,8 @@
    "name": "Quinshon Judkins",
    "pos": "RB",
    "team": "CLE",
-   "injury": "Questionable",
-   "injury_detail": "Concussion",
+   "injury": null,
+   "injury_detail": null,
    "proj": 4.45,
    "season_pts": 98.2,
    "gp": 11,
@@ -667,7 +667,7 @@
    "team": "BAL",
    "injury": null,
    "injury_detail": null,
-   "proj": 7.8,
+   "proj": 7.79,
    "season_pts": 87.9,
    "gp": 14,
    "ppg": 6.3,
@@ -734,7 +734,7 @@
    "slot": "RB",
    "id": "7021",
    "name": "Rico Dowdle",
-   "proj": 9.21
+   "proj": 9.45
   },
   {
    "slot": "WR",
@@ -764,7 +764,7 @@
    "slot": "FLEX",
    "id": "5995",
    "name": "Justice Hill",
-   "proj": 7.8
+   "proj": 7.79
   },
   {
    "slot": "K",
@@ -776,11 +776,11 @@
    "slot": "DEF",
    "id": "WAS",
    "name": "WAS D/ST",
-   "proj": 5.56
+   "proj": 5.55
   }
  ],
- "proj_current": 103.96,
- "proj_optimal": 105.96,
+ "proj_current": 104.31,
+ "proj_optimal": 106.18,
  "schedule_results": [
   {
    "week": 1,
@@ -922,7 +922,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "QB1",
-    "trend_rank": 7,
+    "trend_rank": 9,
     "waiver_note": null
    },
    {
@@ -976,7 +976,34 @@
     "game_status": "pre_game",
     "bye": 6,
     "depth": "QB1",
-    "trend_rank": 60,
+    "trend_rank": null,
+    "waiver_note": null
+   },
+   {
+    "id": "9229",
+    "name": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "team": "IND",
+    "injury": null,
+    "injury_detail": null,
+    "proj": 18.5,
+    "season_pts": 66.24,
+    "gp": 5,
+    "ppg": 13.2,
+    "recent": [
+     null,
+     32.5,
+     16.4
+    ],
+    "snap_pct": 24,
+    "tgt_pg": 0.2,
+    "rush_pg": 6.6,
+    "opp": "vs CIN",
+    "game_date": "2026-12-26",
+    "game_status": "pre_game",
+    "bye": 13,
+    "depth": "QB1",
+    "trend_rank": null,
     "waiver_note": null
    },
    {
@@ -1007,40 +1034,13 @@
     "waiver_note": null
    },
    {
-    "id": "9229",
-    "name": "Anthony Richardson Sr.",
-    "pos": "QB",
-    "team": "IND",
-    "injury": null,
-    "injury_detail": null,
-    "proj": 18.35,
-    "season_pts": 66.24,
-    "gp": 5,
-    "ppg": 13.2,
-    "recent": [
-     null,
-     32.5,
-     16.4
-    ],
-    "snap_pct": 24,
-    "tgt_pg": 0.2,
-    "rush_pg": 6.6,
-    "opp": "vs CIN",
-    "game_date": "2026-12-26",
-    "game_status": "pre_game",
-    "bye": 13,
-    "depth": "QB1",
-    "trend_rank": null,
-    "waiver_note": null
-   },
-   {
     "id": "4892",
     "name": "Baker Mayfield",
     "pos": "QB",
     "team": "TB",
     "injury": null,
     "injury_detail": null,
-    "proj": 16.98,
+    "proj": 16.85,
     "season_pts": 158.36,
     "gp": 11,
     "ppg": 14.4,
@@ -1115,6 +1115,33 @@
     "waiver_note": null
    },
    {
+    "id": "11292",
+    "name": "Tommy DeVito",
+    "pos": "QB",
+    "team": "NE",
+    "injury": "Questionable",
+    "injury_detail": "Chest",
+    "proj": 17.47,
+    "season_pts": 79.02,
+    "gp": 7,
+    "ppg": 11.3,
+    "recent": [
+     25.7,
+     2.82,
+     20.4
+    ],
+    "snap_pct": 36,
+    "tgt_pg": null,
+    "rush_pg": 2.6,
+    "opp": "@ NYJ",
+    "game_date": "2026-12-27",
+    "game_status": "pre_game",
+    "bye": 11,
+    "depth": "QB1",
+    "trend_rank": null,
+    "waiver_note": null
+   },
+   {
     "id": "421",
     "name": "Matthew Stafford",
     "pos": "QB",
@@ -1140,33 +1167,6 @@
     "depth": "QB1",
     "trend_rank": null,
     "waiver_note": null
-   },
-   {
-    "id": "11292",
-    "name": "Tommy DeVito",
-    "pos": "QB",
-    "team": "NE",
-    "injury": "Questionable",
-    "injury_detail": "Chest",
-    "proj": 17.34,
-    "season_pts": 79.02,
-    "gp": 7,
-    "ppg": 11.3,
-    "recent": [
-     25.7,
-     2.82,
-     20.4
-    ],
-    "snap_pct": 36,
-    "tgt_pg": null,
-    "rush_pg": 2.6,
-    "opp": "@ NYJ",
-    "game_date": "2026-12-27",
-    "game_status": "pre_game",
-    "bye": 11,
-    "depth": "QB1",
-    "trend_rank": null,
-    "waiver_note": null
    }
   ],
   "RB": [
@@ -1177,7 +1177,7 @@
     "team": "MIN",
     "injury": null,
     "injury_detail": null,
-    "proj": 7.98,
+    "proj": 7.93,
     "season_pts": 71.3,
     "gp": 10,
     "ppg": 7.1,
@@ -1248,7 +1248,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "RB2",
-    "trend_rank": 45,
+    "trend_rank": 43,
     "waiver_note": null
    },
    {
@@ -1285,7 +1285,7 @@
     "team": "WAS",
     "injury": null,
     "injury_detail": null,
-    "proj": 2.72,
+    "proj": 2.71,
     "season_pts": 64.4,
     "gp": 13,
     "ppg": 5.0,
@@ -1410,7 +1410,7 @@
     "game_status": "complete",
     "bye": 11,
     "depth": null,
-    "trend_rank": 18,
+    "trend_rank": 16,
     "waiver_note": null
    },
    {
@@ -1420,7 +1420,7 @@
     "team": "TB",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.0,
+    "proj": 4.94,
     "season_pts": 8.9,
     "gp": 4,
     "ppg": 2.2,
@@ -1437,7 +1437,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "RB2",
-    "trend_rank": 50,
+    "trend_rank": 48,
     "waiver_note": null
    },
    {
@@ -1464,7 +1464,7 @@
     "game_status": "complete",
     "bye": 10,
     "depth": "RB2",
-    "trend_rank": 54,
+    "trend_rank": 58,
     "waiver_note": null
    },
    {
@@ -1584,7 +1584,7 @@
     "team": "ATL",
     "injury": null,
     "injury_detail": null,
-    "proj": 6.96,
+    "proj": 6.94,
     "season_pts": 68.3,
     "gp": 12,
     "ppg": 5.7,
@@ -1600,7 +1600,7 @@
     "game_date": "2026-12-27",
     "game_status": "pre_game",
     "bye": 11,
-    "depth": "RWR2",
+    "depth": "RWR1",
     "trend_rank": 21,
     "waiver_note": null
    },
@@ -1790,7 +1790,7 @@
     "game_status": "complete",
     "bye": 11,
     "depth": "SWR3",
-    "trend_rank": 35,
+    "trend_rank": 30,
     "waiver_note": null
    },
    {
@@ -1843,7 +1843,7 @@
     "game_date": "2026-12-27",
     "game_status": "pre_game",
     "bye": 8,
-    "depth": "RWR4",
+    "depth": "RWR2",
     "trend_rank": null,
     "waiver_note": null
    },
@@ -1897,7 +1897,7 @@
     "game_date": "2026-12-27",
     "game_status": "pre_game",
     "bye": 9,
-    "depth": "SWR3",
+    "depth": "SWR2",
     "trend_rank": 19,
     "waiver_note": null
    },
@@ -1924,8 +1924,8 @@
     "game_date": "2026-12-27",
     "game_status": "pre_game",
     "bye": 9,
-    "depth": "LWR4",
-    "trend_rank": null,
+    "depth": "LWR3",
+    "trend_rank": 60,
     "waiver_note": null
    },
    {
@@ -1962,7 +1962,7 @@
     "team": "IND",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.75,
+    "proj": 4.82,
     "season_pts": 37.9,
     "gp": 14,
     "ppg": 2.7,
@@ -1991,7 +1991,7 @@
     "team": "CIN",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.85,
+    "proj": 5.95,
     "season_pts": 76.0,
     "gp": 14,
     "ppg": 5.4,
@@ -2035,7 +2035,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": "TE1",
-    "trend_rank": 23,
+    "trend_rank": 22,
     "waiver_note": null
    },
    {
@@ -2062,7 +2062,7 @@
     "game_status": "complete",
     "bye": 10,
     "depth": "TE1",
-    "trend_rank": 58,
+    "trend_rank": null,
     "waiver_note": null
    },
    {
@@ -2093,40 +2093,13 @@
     "waiver_note": null
    },
    {
-    "id": "2505",
-    "name": "Darren Waller",
-    "pos": "TE",
-    "team": "CAR",
-    "injury": "Questionable",
-    "injury_detail": "Knee",
-    "proj": 3.8,
-    "season_pts": 71.0,
-    "gp": 12,
-    "ppg": 5.9,
-    "recent": [
-     9.1,
-     null,
-     null
-    ],
-    "snap_pct": 51,
-    "tgt_pg": 4.0,
-    "rush_pg": null,
-    "opp": "@ PIT",
-    "game_date": "2026-12-27",
-    "game_status": "pre_game",
-    "bye": 5,
-    "depth": "TE2",
-    "trend_rank": null,
-    "waiver_note": null
-   },
-   {
     "id": "13421",
     "name": "Eli Raridon",
     "pos": "TE",
     "team": "NE",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.0,
+    "proj": 4.06,
     "season_pts": 67.6,
     "gp": 13,
     "ppg": 5.2,
@@ -2180,7 +2153,7 @@
     "team": "NYJ",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.12,
+    "proj": 4.13,
     "season_pts": 54.3,
     "gp": 12,
     "ppg": 4.5,
@@ -2253,6 +2226,33 @@
     "depth": "TE1",
     "trend_rank": null,
     "waiver_note": null
+   },
+   {
+    "id": "12502",
+    "name": "Gunnar Helm",
+    "pos": "TE",
+    "team": "TEN",
+    "injury": null,
+    "injury_detail": null,
+    "proj": 4.46,
+    "season_pts": 44.1,
+    "gp": 14,
+    "ppg": 3.1,
+    "recent": [
+     0,
+     6.3,
+     11.6
+    ],
+    "snap_pct": 79,
+    "tgt_pg": 3.9,
+    "rush_pg": null,
+    "opp": "@ LV",
+    "game_date": "2026-12-27",
+    "game_status": "pre_game",
+    "bye": 9,
+    "depth": "TE1",
+    "trend_rank": 6,
+    "waiver_note": null
    }
   ],
   "K": [
@@ -2263,7 +2263,7 @@
     "team": "NYJ",
     "injury": null,
     "injury_detail": null,
-    "proj": 6.32,
+    "proj": 6.31,
     "season_pts": 148.0,
     "gp": 14,
     "ppg": 10.6,
@@ -2280,7 +2280,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "K1",
-    "trend_rank": 43,
+    "trend_rank": 45,
     "waiver_note": null
    },
    {
@@ -2290,7 +2290,7 @@
     "team": "TB",
     "injury": null,
     "injury_detail": null,
-    "proj": 6.99,
+    "proj": 6.94,
     "season_pts": 124.0,
     "gp": 14,
     "ppg": 8.9,
@@ -2307,7 +2307,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "K1",
-    "trend_rank": 33,
+    "trend_rank": 34,
     "waiver_note": null
    },
    {
@@ -2481,7 +2481,7 @@
     "team": "NYJ",
     "injury": null,
     "injury_detail": null,
-    "proj": 7.9,
+    "proj": 7.89,
     "season_pts": 94.0,
     "gp": 14,
     "ppg": 6.7,
@@ -2498,7 +2498,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": null,
-    "trend_rank": 49,
+    "trend_rank": 52,
     "waiver_note": null
    },
    {
@@ -2579,7 +2579,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": null,
-    "trend_rank": 48,
+    "trend_rank": 49,
     "waiver_note": null
    },
    {
@@ -2616,7 +2616,7 @@
     "team": "NE",
     "injury": null,
     "injury_detail": null,
-    "proj": 6.56,
+    "proj": 6.57,
     "season_pts": 91.0,
     "gp": 14,
     "ppg": 6.5,
@@ -2720,32 +2720,6 @@
    "trend_rank": 6
   },
   {
-   "id": "13269",
-   "name": "Fernando Mendoza",
-   "pos": "QB",
-   "team": "LV",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 21.32,
-   "season_pts": 101.28,
-   "gp": 6,
-   "ppg": 16.9,
-   "recent": [
-    null,
-    10.34,
-    31.96
-   ],
-   "snap_pct": 35,
-   "tgt_pg": null,
-   "rush_pg": 4.2,
-   "opp": "vs TEN",
-   "game_date": "2026-12-27",
-   "game_status": "pre_game",
-   "bye": 13,
-   "depth": "QB1",
-   "trend_rank": 7
-  },
-  {
    "id": "12535",
    "name": "Isaac TeSlaa",
    "pos": "WR",
@@ -2769,6 +2743,32 @@
    "game_status": "pre_game",
    "bye": 6,
    "depth": "LWR3",
+   "trend_rank": 7
+  },
+  {
+   "id": "13269",
+   "name": "Fernando Mendoza",
+   "pos": "QB",
+   "team": "LV",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 21.32,
+   "season_pts": 101.28,
+   "gp": 6,
+   "ppg": 16.9,
+   "recent": [
+    null,
+    10.34,
+    31.96
+   ],
+   "snap_pct": 35,
+   "tgt_pg": null,
+   "rush_pg": 4.2,
+   "opp": "vs TEN",
+   "game_date": "2026-12-27",
+   "game_status": "pre_game",
+   "bye": 13,
+   "depth": "QB1",
    "trend_rank": 9
   },
   {
@@ -2847,7 +2847,7 @@
    "game_status": "complete",
    "bye": 11,
    "depth": null,
-   "trend_rank": 18
+   "trend_rank": 16
   },
   {
    "id": "12520",
@@ -2872,7 +2872,7 @@
    "game_date": "2026-12-27",
    "game_status": "pre_game",
    "bye": 9,
-   "depth": "SWR3",
+   "depth": "SWR2",
    "trend_rank": 19
   },
   {
@@ -2908,7 +2908,7 @@
    "team": "ATL",
    "injury": null,
    "injury_detail": null,
-   "proj": 6.96,
+   "proj": 6.94,
    "season_pts": 68.3,
    "gp": 12,
    "ppg": 5.7,
@@ -2924,7 +2924,7 @@
    "game_date": "2026-12-27",
    "game_status": "pre_game",
    "bye": 11,
-   "depth": "RWR2",
+   "depth": "RWR1",
    "trend_rank": 21
   },
   {
@@ -2951,7 +2951,7 @@
    "game_status": "pre_game",
    "bye": 7,
    "depth": "TE1",
-   "trend_rank": 23
+   "trend_rank": 22
   },
   {
    "id": "BAL",
@@ -2980,32 +2980,6 @@
    "trend_rank": 24
   },
   {
-   "id": "6650",
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "team": "TB",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 6.99,
-   "season_pts": 124.0,
-   "gp": 14,
-   "ppg": 8.9,
-   "recent": [
-    10.0,
-    2.0,
-    10.0
-   ],
-   "snap_pct": null,
-   "tgt_pg": null,
-   "rush_pg": null,
-   "opp": "@ ATL",
-   "game_date": "2026-12-27",
-   "game_status": "pre_game",
-   "bye": 10,
-   "depth": "K1",
-   "trend_rank": 33
-  },
-  {
    "id": "12482",
    "name": "Savion Williams",
    "pos": "WR",
@@ -3029,7 +3003,33 @@
    "game_status": "complete",
    "bye": 11,
    "depth": "SWR3",
-   "trend_rank": 35
+   "trend_rank": 30
+  },
+  {
+   "id": "6650",
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "team": "TB",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 6.94,
+   "season_pts": 124.0,
+   "gp": 14,
+   "ppg": 8.9,
+   "recent": [
+    10.0,
+    2.0,
+    10.0
+   ],
+   "snap_pct": null,
+   "tgt_pg": null,
+   "rush_pg": null,
+   "opp": "@ ATL",
+   "game_date": "2026-12-27",
+   "game_status": "pre_game",
+   "bye": 10,
+   "depth": "K1",
+   "trend_rank": 34
   },
   {
    "id": "NE",
@@ -3038,7 +3038,7 @@
    "team": "NE",
    "injury": null,
    "injury_detail": null,
-   "proj": 6.56,
+   "proj": 6.57,
    "season_pts": 91.0,
    "gp": 14,
    "ppg": 6.5,
@@ -3064,7 +3064,7 @@
    "team": "PIT",
    "injury": null,
    "injury_detail": null,
-   "proj": 13.76,
+   "proj": 14.36,
    "season_pts": 0,
    "gp": 0,
    "ppg": null,
@@ -3081,7 +3081,7 @@
    "game_status": "pre_game",
    "bye": 9,
    "depth": "QB1",
-   "trend_rank": 39
+   "trend_rank": 40
   }
  ],
  "positional_strength": {
@@ -3323,7 +3323,7 @@
      "pos": "WR",
      "team": "BUF",
      "ppg": 9.5,
-     "injury": null,
+     "injury": "Questionable",
      "bye": 7
     },
     {
@@ -3442,7 +3442,7 @@
      "pos": "WR",
      "team": "CLE",
      "ppg": 6.6,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 11
     },
     {
@@ -3521,7 +3521,7 @@
      "pos": "RB",
      "team": "CLE",
      "ppg": 8.9,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 11
     },
     {
@@ -4053,7 +4053,7 @@
      "pos": "RB",
      "team": "ARI",
      "ppg": 7.1,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 14
     },
     {
@@ -4077,7 +4077,7 @@
      "pos": "WR",
      "team": "SF",
      "ppg": 9.7,
-     "injury": "Questionable",
+     "injury": "Out",
      "bye": 8
     },
     {
@@ -4085,7 +4085,7 @@
      "pos": "WR",
      "team": "TEN",
      "ppg": 9.4,
-     "injury": "Questionable",
+     "injury": "Out",
      "bye": 9
     },
     {
@@ -4172,7 +4172,7 @@
      "pos": "RB",
      "team": "MIA",
      "ppg": 8.8,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 6
     },
     {
@@ -4212,7 +4212,7 @@
      "pos": "RB",
      "team": "MIA",
      "ppg": 1.9,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 6
     },
     {
@@ -4299,7 +4299,7 @@
      "pos": "RB",
      "team": "TB",
      "ppg": 15.7,
-     "injury": "Doubtful",
+     "injury": "Out",
      "bye": 10
     },
     {
@@ -4347,7 +4347,7 @@
      "pos": "WR",
      "team": "SF",
      "ppg": 9.1,
-     "injury": "Questionable",
+     "injury": "Out",
      "bye": 8
     },
     {
@@ -4458,7 +4458,7 @@
      "pos": "RB",
      "team": "JAX",
      "ppg": 13.5,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 7
     },
     {
@@ -4474,7 +4474,7 @@
      "pos": "RB",
      "team": "CHI",
      "ppg": 11.1,
-     "injury": null,
+     "injury": "Out",
      "bye": 10
     },
     {
@@ -4490,7 +4490,7 @@
      "pos": "WR",
      "team": "ATL",
      "ppg": 9.5,
-     "injury": "Questionable",
+     "injury": "Out",
      "bye": 11
     },
     {
@@ -4530,7 +4530,7 @@
      "pos": "TE",
      "team": "PIT",
      "ppg": 6.1,
-     "injury": "Questionable",
+     "injury": "Out",
      "bye": 9
     },
     {
@@ -4649,7 +4649,7 @@
      "pos": "TE",
      "team": "BUF",
      "ppg": 6.3,
-     "injury": null,
+     "injury": "Questionable",
      "bye": 7
     },
     {
@@ -4696,7 +4696,7 @@
      "pos": "RB",
      "team": "ATL",
      "ppg": 15.4,
-     "injury": "Questionable",
+     "injury": "Out",
      "bye": 11
     },
     {
@@ -4784,7 +4784,7 @@
      "pos": "TE",
      "team": "ATL",
      "ppg": 5.0,
-     "injury": "Questionable",
+     "injury": null,
      "bye": 11
     },
     {
