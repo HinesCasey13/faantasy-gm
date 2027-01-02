@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:18:31.895372-05:00",
+ "generated_at": "2027-01-02T06:17:16.572632-05:00",
  "nfl_state": {
   "week": 17,
   "leg": 17,
@@ -318,7 +318,7 @@
    "team": "HOU",
    "injury": null,
    "injury_detail": null,
-   "proj": 17.21,
+   "proj": 17.23,
    "season_pts": 335.52,
    "gp": 15,
    "ppg": 22.4,
@@ -399,7 +399,7 @@
    "team": "GB",
    "injury": null,
    "injury_detail": null,
-   "proj": 10.75,
+   "proj": 10.78,
    "season_pts": 179.7,
    "gp": 15,
    "ppg": 12.0,
@@ -551,7 +551,7 @@
    "game_status": "pre_game",
    "bye": 5,
    "depth": "K1",
-   "trend_rank": 14
+   "trend_rank": 16
   },
   {
    "slot": "DEF",
@@ -578,7 +578,7 @@
    "game_status": "pre_game",
    "bye": 7,
    "depth": null,
-   "trend_rank": 36
+   "trend_rank": 41
   }
  ],
  "my_bench": [
@@ -589,7 +589,7 @@
    "team": "PHI",
    "injury": null,
    "injury_detail": null,
-   "proj": 3.29,
+   "proj": 3.32,
    "season_pts": 51.6,
    "gp": 10,
    "ppg": 5.2,
@@ -723,7 +723,7 @@
    "slot": "QB",
    "id": "9758",
    "name": "C.J. Stroud",
-   "proj": 17.21
+   "proj": 17.23
   },
   {
    "slot": "RB",
@@ -741,7 +741,7 @@
    "slot": "WR",
    "id": "12501",
    "name": "Matthew Golden",
-   "proj": 10.75
+   "proj": 10.78
   },
   {
    "slot": "WR",
@@ -780,8 +780,8 @@
    "proj": 9.43
   }
  ],
- "proj_current": 90.45,
- "proj_optimal": 99.32,
+ "proj_current": 90.5,
+ "proj_optimal": 99.37,
  "schedule_results": [
   {
    "week": 1,
@@ -915,7 +915,7 @@
      5.34,
      13.98
     ],
-    "snap_pct": 96,
+    "snap_pct": 97,
     "tgt_pg": 0.1,
     "rush_pg": 3.3,
     "opp": "@ CIN",
@@ -1004,7 +1004,7 @@
     "game_status": "pre_game",
     "bye": 11,
     "depth": "QB1",
-    "trend_rank": 26,
+    "trend_rank": 25,
     "waiver_note": null
    },
    {
@@ -1095,7 +1095,7 @@
     "team": "NE",
     "injury": "Questionable",
     "injury_detail": "Chest",
-    "proj": 15.07,
+    "proj": 15.01,
     "season_pts": 80.98,
     "gp": 8,
     "ppg": 10.1,
@@ -1205,7 +1205,7 @@
     "team": "PHI",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.7,
+    "proj": 5.64,
     "season_pts": 27.6,
     "gp": 7,
     "ppg": 3.9,
@@ -1222,8 +1222,8 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "RB1",
-    "trend_rank": 44,
-    "waiver_note": "recently dropped (1.1d ago) - likely on waivers"
+    "trend_rank": 45,
+    "waiver_note": "recently dropped (1.4d ago) - likely on waivers"
    },
    {
     "id": "13424",
@@ -1340,7 +1340,7 @@
     "team": "HOU",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.8,
+    "proj": 5.79,
     "season_pts": 14.5,
     "gp": 10,
     "ppg": 1.4,
@@ -1394,7 +1394,7 @@
     "team": "PHI",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.14,
+    "proj": 5.03,
     "season_pts": 12.0,
     "gp": 6,
     "ppg": 2.0,
@@ -1475,7 +1475,7 @@
     "team": "SF",
     "injury": null,
     "injury_detail": null,
-    "proj": 6.15,
+    "proj": 6.06,
     "season_pts": 7.0,
     "gp": 13,
     "ppg": 0.5,
@@ -1492,7 +1492,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "RB3",
-    "trend_rank": 40,
+    "trend_rank": 36,
     "waiver_note": null
    },
    {
@@ -1602,7 +1602,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": "LWR3",
-    "trend_rank": 12,
+    "trend_rank": 11,
     "waiver_note": null
    },
    {
@@ -1683,7 +1683,7 @@
     "game_status": "pre_game",
     "bye": 7,
     "depth": "LWR2",
-    "trend_rank": 47,
+    "trend_rank": 48,
     "waiver_note": null
    },
    {
@@ -1737,7 +1737,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "RWR2",
-    "trend_rank": 34,
+    "trend_rank": 33,
     "waiver_note": null
    },
    {
@@ -1810,7 +1810,7 @@
      6.3,
      7.8
     ],
-    "snap_pct": 62,
+    "snap_pct": 64,
     "tgt_pg": 3.8,
     "rush_pg": null,
     "opp": "@ CIN",
@@ -1818,7 +1818,7 @@
     "game_status": "complete",
     "bye": 13,
     "depth": "RWR2",
-    "trend_rank": 53,
+    "trend_rank": 57,
     "waiver_note": null
    },
    {
@@ -1828,7 +1828,7 @@
     "team": "NE",
     "injury": null,
     "injury_detail": null,
-    "proj": 4.49,
+    "proj": 4.46,
     "season_pts": 53.3,
     "gp": 11,
     "ppg": 4.8,
@@ -1882,7 +1882,7 @@
     "team": "HOU",
     "injury": "Questionable",
     "injury_detail": "Abdomen",
-    "proj": 3.43,
+    "proj": 3.44,
     "season_pts": 44.5,
     "gp": 8,
     "ppg": 5.6,
@@ -1909,7 +1909,7 @@
     "team": "PHI",
     "injury": "Questionable",
     "injury_detail": "Knee",
-    "proj": 3.83,
+    "proj": 3.85,
     "season_pts": 60.5,
     "gp": 13,
     "ppg": 4.7,
@@ -1936,7 +1936,7 @@
     "team": "SF",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.07,
+    "proj": 5.13,
     "season_pts": 40.5,
     "gp": 12,
     "ppg": 3.4,
@@ -1963,7 +1963,7 @@
     "team": "SF",
     "injury": null,
     "injury_detail": null,
-    "proj": 5.4,
+    "proj": 5.52,
     "season_pts": 25.6,
     "gp": 9,
     "ppg": 2.8,
@@ -1980,7 +1980,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "LWR4",
-    "trend_rank": 9,
+    "trend_rank": 7,
     "waiver_note": null
    }
   ],
@@ -2009,7 +2009,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "TE1",
-    "trend_rank": 59,
+    "trend_rank": 60,
     "waiver_note": null
    },
    {
@@ -2063,7 +2063,7 @@
     "game_status": "pre_game",
     "bye": 8,
     "depth": "TE1",
-    "trend_rank": 55,
+    "trend_rank": 56,
     "waiver_note": null
    },
    {
@@ -2127,7 +2127,7 @@
     "team": "NE",
     "injury": null,
     "injury_detail": null,
-    "proj": 3.76,
+    "proj": 3.74,
     "season_pts": 67.6,
     "gp": 14,
     "ppg": 4.8,
@@ -2181,7 +2181,7 @@
     "team": "HOU",
     "injury": null,
     "injury_detail": null,
-    "proj": 3.77,
+    "proj": 3.78,
     "season_pts": 60.4,
     "gp": 15,
     "ppg": 4.0,
@@ -2281,7 +2281,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": "K1",
-    "trend_rank": 49,
+    "trend_rank": 50,
     "waiver_note": null
    },
    {
@@ -2308,7 +2308,7 @@
     "game_status": "pre_game",
     "bye": 10,
     "depth": "K1",
-    "trend_rank": 39,
+    "trend_rank": 43,
     "waiver_note": null
    },
    {
@@ -2500,7 +2500,7 @@
     "bye": 6,
     "depth": null,
     "trend_rank": null,
-    "waiver_note": "recently dropped (1.1d ago) - likely on waivers"
+    "waiver_note": "recently dropped (1.4d ago) - likely on waivers"
    },
    {
     "id": "GB",
@@ -2553,7 +2553,7 @@
     "game_status": "pre_game",
     "bye": 13,
     "depth": null,
-    "trend_rank": 11,
+    "trend_rank": 12,
     "waiver_note": null
    },
    {
@@ -2701,7 +2701,7 @@
    "team": "SF",
    "injury": null,
    "injury_detail": null,
-   "proj": 5.4,
+   "proj": 5.52,
    "season_pts": 25.6,
    "gp": 9,
    "ppg": 2.8,
@@ -2718,33 +2718,7 @@
    "game_status": "pre_game",
    "bye": 8,
    "depth": "LWR4",
-   "trend_rank": 9
-  },
-  {
-   "id": "LV",
-   "name": "LV D/ST",
-   "pos": "DEF",
-   "team": "LV",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 7.17,
-   "season_pts": 101.0,
-   "gp": 15,
-   "ppg": 6.7,
-   "recent": [
-    1.0,
-    3.0,
-    14.0
-   ],
-   "snap_pct": null,
-   "tgt_pg": null,
-   "rush_pg": null,
-   "opp": "@ ARI",
-   "game_date": "2027-01-03",
-   "game_status": "pre_game",
-   "bye": 13,
-   "depth": null,
-   "trend_rank": 11
+   "trend_rank": 7
   },
   {
    "id": "11637",
@@ -2770,6 +2744,32 @@
    "game_status": "pre_game",
    "bye": 7,
    "depth": "LWR3",
+   "trend_rank": 11
+  },
+  {
+   "id": "LV",
+   "name": "LV D/ST",
+   "pos": "DEF",
+   "team": "LV",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 7.17,
+   "season_pts": 101.0,
+   "gp": 15,
+   "ppg": 6.7,
+   "recent": [
+    1.0,
+    3.0,
+    14.0
+   ],
+   "snap_pct": null,
+   "tgt_pg": null,
+   "rush_pg": null,
+   "opp": "@ ARI",
+   "game_date": "2027-01-03",
+   "game_status": "pre_game",
+   "bye": 13,
+   "depth": null,
    "trend_rank": 12
   },
   {
@@ -2848,7 +2848,7 @@
    "game_status": "pre_game",
    "bye": 11,
    "depth": "QB1",
-   "trend_rank": 26
+   "trend_rank": 25
   },
   {
    "id": "4144",
@@ -2857,7 +2857,7 @@
    "team": "GB",
    "injury": null,
    "injury_detail": null,
-   "proj": 4.15,
+   "proj": 4.17,
    "season_pts": 14.2,
    "gp": 14,
    "ppg": 1.0,
@@ -2874,7 +2874,7 @@
    "game_status": "pre_game",
    "bye": 11,
    "depth": "TE1",
-   "trend_rank": 28
+   "trend_rank": 29
   },
   {
    "id": "6828",
@@ -2883,7 +2883,7 @@
    "team": "PHI",
    "injury": null,
    "injury_detail": null,
-   "proj": 5.14,
+   "proj": 5.03,
    "season_pts": 12.0,
    "gp": 6,
    "ppg": 2.0,
@@ -2926,7 +2926,7 @@
    "game_status": "pre_game",
    "bye": 8,
    "depth": "RWR2",
-   "trend_rank": 34
+   "trend_rank": 33
   },
   {
    "id": "11603",
@@ -2955,6 +2955,84 @@
    "trend_rank": 35
   },
   {
+   "id": "12467",
+   "name": "Jordan James",
+   "pos": "RB",
+   "team": "SF",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 6.06,
+   "season_pts": 7.0,
+   "gp": 13,
+   "ppg": 0.5,
+   "recent": [
+    0,
+    2.0,
+    0.0
+   ],
+   "snap_pct": 4,
+   "tgt_pg": 0.1,
+   "rush_pg": 1.2,
+   "opp": "vs PHI",
+   "game_date": "2027-01-03",
+   "game_status": "pre_game",
+   "bye": 8,
+   "depth": "RB3",
+   "trend_rank": 36
+  },
+  {
+   "id": "13324",
+   "name": "Matt Hibner",
+   "pos": "TE",
+   "team": "BAL",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 2.49,
+   "season_pts": 32.3,
+   "gp": 15,
+   "ppg": 2.2,
+   "recent": [
+    4.7,
+    0.8,
+    1.8
+   ],
+   "snap_pct": 49,
+   "tgt_pg": 1.7,
+   "rush_pg": null,
+   "opp": "@ CIN",
+   "game_date": "2026-12-31",
+   "game_status": "complete",
+   "bye": 13,
+   "depth": "TE3",
+   "trend_rank": 38
+  },
+  {
+   "id": "4981",
+   "name": "Calvin Ridley",
+   "pos": "WR",
+   "team": "TEN",
+   "injury": null,
+   "injury_detail": null,
+   "proj": 5.27,
+   "season_pts": 34.1,
+   "gp": 14,
+   "ppg": 2.4,
+   "recent": [
+    0,
+    1.2,
+    10.1
+   ],
+   "snap_pct": 47,
+   "tgt_pg": 2.3,
+   "rush_pg": null,
+   "opp": "vs PIT",
+   "game_date": "2027-01-03",
+   "game_status": "pre_game",
+   "bye": 9,
+   "depth": "LWR4",
+   "trend_rank": 40
+  },
+  {
    "id": "6650",
    "name": "Chase McLaughlin",
    "pos": "K",
@@ -2978,59 +3056,7 @@
    "game_status": "pre_game",
    "bye": 10,
    "depth": "K1",
-   "trend_rank": 39
-  },
-  {
-   "id": "12467",
-   "name": "Jordan James",
-   "pos": "RB",
-   "team": "SF",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 6.15,
-   "season_pts": 7.0,
-   "gp": 13,
-   "ppg": 0.5,
-   "recent": [
-    0,
-    2.0,
-    0.0
-   ],
-   "snap_pct": 4,
-   "tgt_pg": 0.1,
-   "rush_pg": 1.2,
-   "opp": "vs PHI",
-   "game_date": "2027-01-03",
-   "game_status": "pre_game",
-   "bye": 8,
-   "depth": "RB3",
-   "trend_rank": 40
-  },
-  {
-   "id": "13324",
-   "name": "Matt Hibner",
-   "pos": "TE",
-   "team": "BAL",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 2.49,
-   "season_pts": 32.3,
-   "gp": 15,
-   "ppg": 2.2,
-   "recent": [
-    4.7,
-    0.8,
-    1.8
-   ],
-   "snap_pct": 48,
-   "tgt_pg": 1.7,
-   "rush_pg": null,
-   "opp": "@ CIN",
-   "game_date": "2026-12-31",
-   "game_status": "complete",
-   "bye": 13,
-   "depth": "TE3",
-   "trend_rank": 42
+   "trend_rank": 43
   },
   {
    "id": "9225",
@@ -3039,7 +3065,7 @@
    "team": "PHI",
    "injury": null,
    "injury_detail": null,
-   "proj": 5.7,
+   "proj": 5.64,
    "season_pts": 27.6,
    "gp": 7,
    "ppg": 3.9,
@@ -3056,33 +3082,7 @@
    "game_status": "pre_game",
    "bye": 10,
    "depth": "RB1",
-   "trend_rank": 44
-  },
-  {
-   "id": "13303",
-   "name": "Cade Klubnik",
-   "pos": "QB",
-   "team": "NYJ",
-   "injury": null,
-   "injury_detail": null,
-   "proj": 0,
-   "season_pts": 36.86,
-   "gp": 3,
-   "ppg": 12.3,
-   "recent": [
-    null,
-    7.68,
-    23.1
-   ],
-   "snap_pct": 12,
-   "tgt_pg": null,
-   "rush_pg": 1.3,
-   "opp": "vs MIN",
-   "game_date": "2027-01-03",
-   "game_status": "pre_game",
-   "bye": 13,
-   "depth": "QB2",
-   "trend_rank": 46
+   "trend_rank": 45
   }
  ],
  "positional_strength": {
